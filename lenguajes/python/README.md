@@ -6,7 +6,7 @@ Fundamentos del lenguaje Python: sintaxis, estructuras de datos y programación 
 
 | N.º | Tema | Estado |
 |-----|------|--------|
-| 01 | [Primeros pasos](01-primeros-pasos/) | En curso |
+| 01 | [Primeros pasos](01-primeros-pasos/) | Completado |
 | 02 | Variables y tipos de datos | Por comenzar |
 | 03 | Operadores | Por comenzar |
 | 04 | Entrada de datos y conversión de tipos | Por comenzar |
